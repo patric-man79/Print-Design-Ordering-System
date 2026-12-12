@@ -4,7 +4,7 @@
 ![Dashboard](shot1.png)
 
 ### Product Management
-![Product Management](Screenshot/shot2.png)
+![Product Management](shot2.png)
 
 ### Ordering Interface
-![Ordering Interface](Screenshot/shot3.png)
+![Ordering Interface](shot3.png)
