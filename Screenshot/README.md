@@ -1,7 +1,7 @@
-## Application Screenshots
+## Application Screenshot
 
 ### Main Dashboard
-![Dashboard](Screenshot/shot1.png)
+![Dashboard](shot1.png)
 
 ### Product Management
 ![Product Management](Screenshot/shot2.png)
